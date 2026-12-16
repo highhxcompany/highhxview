@@ -1,0 +1,22 @@
+node_modules/
+.next/
+venv/
+__pycache__/
+*.pyc
+.env
+backend/data/projects/*.json
+
+# Dependencies and local environments
+venv/
+.venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+dist/
+build/
+backend/data/projects/
